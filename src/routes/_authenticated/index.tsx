@@ -263,10 +263,15 @@ function Dashboard() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-          <div className="flex items-center gap-2">
-            <Truck className="size-5 text-[color:var(--brand)]" />
-            <h1 className="text-lg font-bold">מעקב בדיקות רכבים</h1>
-          </div>
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 sm:justify-start">
+  <div className="flex items-center gap-2">
+    <Truck className="size-5 text-[color:var(--brand)]" />
+    <h1 className="text-lg font-bold">מעקב בדיקות רכבים</h1>
+  </div>
+  <span className="text-xs text-muted-foreground">
+    נוצר על ידי מחלקת אלחוט 5161
+  </span>
+</div>
           <div className="flex flex-wrap items-center gap-2">
             <Button asChild variant="outline" size="sm">
               <Link to="/import">
