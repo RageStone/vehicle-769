@@ -269,7 +269,7 @@ function Dashboard() {
     <h1 className="text-lg font-bold">מעקב בדיקות רכבים</h1>
   </div>
   <span className="text-xs text-muted-foreground">
-    נוצר על ידי מחלקת אלחוט 5161
+    נוצר על ידי אורי שניר ממחלקת אלחוט 5161
   </span>
 </div>
           <div className="flex flex-wrap items-center gap-2">
